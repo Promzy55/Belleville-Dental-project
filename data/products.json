@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Whitening Toothpaste",
+    "description": "Helps remove stains and strengthen enamel.",
+    "image": "assets/images/whitening_toothpaste.jpg",
+    "rating": 4,
+    "price" : 2500,
+    "category":"toothpaste"
+  },
+  {
+    "name": "Kids Toothbrush",
+    "description": "Soft bristles designed for children.",
+    "image": "assets/images/kids_toothbrush.jpg",
+    "rating": 5,
+    "price": 1800,
+    "category": "kids"
+  },
+  {
+    "name": "Electric Toothbrush",
+    "description": "Advanced electric toothbrush for deep cleaning.",
+    "image": "assets/images/electric_toothbrush.jpg",
+    "rating": 3,
+    "price": 12000,
+    "category": "electrical"
+  }
+]

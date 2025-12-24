@@ -1,0 +1,341 @@
+/* ============================= */
+/* GLOBAL */
+/* ============================= */
+
+body {
+  background-color: #f8f9fa;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+h2 {
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #0d6efd;
+}
+
+.section {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+  animation: fadeEffect 0.4s ease-in-out;
+}
+
+/* ============================= */
+/* NAVBAR */
+/* ============================= */
+
+.navbar-nav .nav-link {
+  position: relative;
+  color: #ffffff !important;
+  font-weight: 500;
+  padding: 8px 14px;
+  transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffe082 !important;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 3px;
+  background-color: #ffe082;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  transition: width 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+  width: 100%;
+}
+
+.navbar-nav .nav-link.active {
+  color: #ffeb3b !important;
+  font-weight: 600;
+}
+
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+  background-color: #ffeb3b;
+}
+
+/* ============================= */
+/* HERO HOME SECTION */
+/* ============================= */
+
+#home {
+  background: linear-gradient(120deg, #0d6efd, #4dabf7);
+  color: #fff;
+}
+
+#home h2 {
+  color: #fff;
+}
+
+#home p {
+  font-size: 18px;
+}
+
+/* ============================= */
+/* CARDS */
+/* ============================= */
+
+.card {
+  border-radius: 12px;
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* ============================= */
+/* PRODUCTS */
+/* ============================= */
+
+#productFilter {
+  max-width: 300px;
+  border-radius: 8px;
+}
+
+/* ============================= */
+/* RATING STARS */
+/* ============================= */
+
+.star {
+  cursor: pointer;
+  font-size: 1.3rem;
+  color: #ccc;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.star:hover {
+  transform: scale(1.2);
+}
+
+.star.active {
+  color: gold;
+}
+
+/* ============================= */
+/* SITEMAP */
+/* ============================= */
+
+#sitemap .list-group-item {
+  font-size: 16px;
+  padding: 12px;
+  transition: background 0.2s ease;
+}
+
+#sitemap .list-group-item:hover {
+  background-color: #e9f2ff;
+}
+
+/* ============================= */
+/* CONTACT FORM */
+/* ============================= */
+
+#contact form {
+  max-width: 600px;
+}
+
+#contact .form-control {
+  border-radius: 8px;
+}
+
+/* ============================= */
+/* FOOTER TICKER */
+/* ============================= */
+
+footer {
+  font-size: 14px;
+  overflow: hidden;
+}
+
+#ticker {
+  white-space: nowrap;
+  animation: scrollTicker 15s linear infinite;
+}
+
+@keyframes scrollTicker {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* ============================= */
+/* FADE */
+/* ============================= */
+
+@keyframes fadeEffect {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width: 768px) {
+  header h4 {
+    font-size: 18px;
+  }
+
+  .section {
+    padding: 20px;
+  }
+}
+#gallery .card {
+  overflow: hidden;
+}
+
+#gallery img {
+  transition: transform 0.4s ease;
+}
+
+#gallery .card:hover img {
+  transform: scale(1.08);
+}
+
+#gallery .card-body {
+  background-color: #f1f7ff;
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+/* ============================= */
+/* Gallery Hover Effects */
+/* ============================= */
+
+#galleryGrid .card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+#galleryGrid img {
+  transition: transform 0.4s ease;
+}
+
+#galleryGrid .card:hover img {
+  transform: scale(1.1);
+}
+
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(13, 110, 253, 0.75);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  text-align: center;
+  padding: 15px;
+}
+
+#galleryGrid .card:hover .gallery-overlay {
+  opacity: 1;
+}
+
+
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.6s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+.gallery-card {
+   position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  
+}
+
+.gallery-card:hover img {
+  transform: scale(1.1);
+}
+.hero-section {
+  background: linear-gradient(135deg, #e8f5ff, #ffffff);
+  padding: 80px 0;
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0d6efd;
+}
+
+.hero-text {
+  font-size: 1.1rem;
+  color: #555;
+  margin-top: 15px;
+}
+
+.hero-image {
+  max-height: 420px;
+}
+.trust-card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease;
+}
+
+.trust-card:hover {
+  transform: translateY(-6px);
+}
+
+.trust-card h5 {
+  margin-top: 15px;
+  font-weight: 600;
+}
+gallery-overlay h6 {
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Advancements in Preventive Dentistry",
+    "description": "An overview of modern preventive dental techniques.",
+    "pdf": "assets/docs/preventive_dentistry.pdf",
+    "video": "https://youtu.be/2AYxARtPVOs?si=Bd8n85AA92M-_lDJ"
+  },
+  {
+    "title": "Children Oral Health Awareness",
+    "description": "Research focused on improving dental care among children.",
+    "pdf": "assets/docs/children_oral_health.pdf",
+    "video": "https://youtu.be/ObVuZ7w-HuU?si=B0-xExsOMeNHcj6X"
+  },
+  {
+    "title": "Electric Toothbrush Effectiveness",
+    "description": "A comparative study between manual and electric toothbrushes.",
+    "pdf": "",
+    "video": "https://youtu.be/oLCgOOADdQU?si=6Bw3TuxOahCv2Kd2"
+  }
+]
